@@ -1,0 +1,48 @@
+[
+  {
+    "MSSV": "2310001",
+    "HoTenLot": "Nguyen Van",
+    "Ten": "An",
+    "NgaySinh": "2002-03-15T00:00:00",
+    "Lop": "CTK23",
+    "GioiTinh": true,
+    "CMND": "123456789",
+    "SDT": "0912,345,678",
+    "DiaChi": "123 Le Loi, Q1, HCM",
+    "MonHoc": [
+      "Mạng máy tính",
+      "Lập trình mạng",
+      "Đồ án cơ sở",
+      "An toàn và bảo mật hệ thống"
+    ]
+  },
+  {
+    "MSSV": "2310002",
+    "HoTenLot": "Tran Thi",
+    "Ten": "Binh",
+    "NgaySinh": "2002-07-22T00:00:00",
+    "Lop": "CTK23",
+    "GioiTinh": false,
+    "CMND": "234567891",
+    "SDT": "0987,654,321",
+    "DiaChi": "45 Tran Hung Dao, HCM",
+    "MonHoc": [
+      "Hệ điều hành",
+      "Đồ án cơ sở"
+    ]
+  },
+  {
+    "MSSV": "2310003",
+    "HoTenLot": "Le Hoang",
+    "Ten": "Cuong",
+    "NgaySinh": "2001-12-05T00:00:00",
+    "Lop": "CTK23",
+    "GioiTinh": true,
+    "CMND": "345678912",
+    "SDT": "0912345679",
+    "DiaChi": "67 Nguyen Trai, HN",
+    "MonHoc": [
+      "Lập trình trên thiết bị di động"
+    ]
+  }
+]

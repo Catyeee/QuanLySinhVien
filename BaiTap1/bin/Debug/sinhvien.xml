@@ -1,0 +1,48 @@
+<ArrayOfSinhVien xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <SinhVien>
+    <MSSV>2310001</MSSV>
+    <HoTenLot>Nguyen Van</HoTenLot>
+    <Ten>An</Ten>
+    <NgaySinh>2002-03-15T00:00:00</NgaySinh>
+    <Lop>CTK23</Lop>
+    <GioiTinh>true</GioiTinh>
+    <CMND>123456789</CMND>
+    <SDT>0912,345,678</SDT>
+    <DiaChi>123 Le Loi, Q1, HCM</DiaChi>
+    <MonHoc>
+      <string>Mạng máy tính</string>
+      <string>Lập trình mạng</string>
+      <string>Đồ án cơ sở</string>
+      <string>An toàn và bảo mật hệ thống</string>
+    </MonHoc>
+  </SinhVien>
+  <SinhVien>
+    <MSSV>2310002</MSSV>
+    <HoTenLot>Tran Thi</HoTenLot>
+    <Ten>Binh</Ten>
+    <NgaySinh>2002-07-22T00:00:00</NgaySinh>
+    <Lop>CTK23</Lop>
+    <GioiTinh>false</GioiTinh>
+    <CMND>234567891</CMND>
+    <SDT>0987,654,321</SDT>
+    <DiaChi>45 Tran Hung Dao, HCM</DiaChi>
+    <MonHoc>
+      <string>Hệ điều hành</string>
+      <string>Đồ án cơ sở</string>
+    </MonHoc>
+  </SinhVien>
+  <SinhVien>
+    <MSSV>2310003</MSSV>
+    <HoTenLot>Le Hoang</HoTenLot>
+    <Ten>Cuong</Ten>
+    <NgaySinh>2001-12-05T00:00:00</NgaySinh>
+    <Lop>CTK23</Lop>
+    <GioiTinh>true</GioiTinh>
+    <CMND>345678912</CMND>
+    <SDT>0912345679</SDT>
+    <DiaChi>67 Nguyen Trai, HN</DiaChi>
+    <MonHoc>
+      <string>Lập trình trên thiết bị di động</string>
+    </MonHoc>
+  </SinhVien>
+</ArrayOfSinhVien>

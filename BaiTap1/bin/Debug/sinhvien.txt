@@ -1,0 +1,4 @@
+﻿2310001|Nguyen Van|An|15/03/2002|CTK23|1|123456789|0912,345,678|123 Le Loi, Q1, HCM|Mạng máy tính;Lập trình mạng;Đồ án cơ sở;An toàn và bảo mật hệ thống
+2310002|Tran Thi|Binh|22/07/2002|CTK23|0|234567891|0987,654,321|45 Tran Hung Dao, HCM|Hệ điều hành;Đồ án cơ sở
+2310003|Le Hoang|Cuong|05/12/2001|CTK23|1|345678912|0912345679|67 Nguyen Trai, HN|Lập trình trên thiết bị di động
+2410001|Nguyễn|Nga|17/03/2005|CTK24|0|128378737|0263,516,361|Tổ Thái An|Mạng máy tính;Lập trình CSDL;Lập trình mạng
